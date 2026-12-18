@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "version": 1,
+  "providers": [
+    {"id":"netlabels","name":"Netlabels","description":"Creative Commons releases","adapter":"netlabels","results":3},
+    {"id":"etree","name":"Live Music Archive","description":"Concerts with a matching album or show date","adapter":"etree","results":3}
+  ]
+}
