@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parent / "v2"
 key = Path.home() / ".local/share/ink-provider-signing/directory.pem"
 data = (root / "providers.json").read_bytes()
 release = json.loads(data)
